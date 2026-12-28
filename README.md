@@ -112,7 +112,7 @@ User Input (IP + query)
 ## File Structure
 
 ```
-mini_palantir/
+Threat-intell/
 │
 ├── app.py                      # Home page — investigation launcher
 │
@@ -503,8 +503,8 @@ System prompt positions ARIA as a senior OSINT analyst. Full investigation conte
 ### Install
 
 ```bash
-git clone https://github.com/Ronithmk/mini-palantir.git
-cd mini-palantir
+git clone https://github.com/kushi0907/Threat-intell.git
+cd Threat-intell
 pip install -r requirements.txt
 ```
 
@@ -563,7 +563,7 @@ ARGUS runs fully without any API key. The ARIA AI Analyst (Page 7) is the only f
 
 The app auto-deploys on every push to the main branch. No environment variables are required (ARIA key is entered by users at runtime).
 
-Live deployment: https://mini-palantir.streamlit.app
+Live deployment: https://threat-intell.streamlit.app/
 
 ---
 
